@@ -4,7 +4,7 @@
 
 ## Agrupación
 
-- [Hacking Fight Club](./HFC/HackingFightClub.md)
+- [Hacking Fight Club](HackingFightClub.md)
 
 ## Materias
 
